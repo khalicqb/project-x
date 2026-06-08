@@ -3,88 +3,291 @@
 <!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
 <!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
 <!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
-<html>
-    <head>
-      <meta charset="UTF-8">
-  <title>POOLISHED FLAVOR</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', sans-serif;
-      background: linear-gradient(135deg, #ffe0f0, #fff5cc);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Flavored Nail Polish</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
     }
 
-    .logo-container {
-      text-align: center;
+    body{
+        background:#fff8fc;
+        color:#333;
     }
 
-    .logo {
-      font-size: 48px;
-      font-weight: bold;
-      color: #d63384;
-      position: relative;
-      display: inline-block;
+    /* Navbar */
+    nav{
+        background:#ff69b4;
+        padding:15px;
     }
 
-    .logo::after {
-      content: "🍓🍑🍒";
-      font-size: 24px;
-      position: absolute;
-      right: -80px;
-      top: 5px;
+    nav ul{
+        display:flex;
+        list-style:none;
+        justify-content:center;
+        gap:30px;
     }
 
-    .tagline {
-      font-size: 18px;
-      color: #6c757d;
-      margin-top: 10px;
-      letter-spacing: 1px;
+    nav a{
+        color:white;
+        text-decoration:none;
+        font-weight:bold;
     }
 
-    .nail-icon {
-      width: 60px;
-      height: 120px;
-      background: #ff66b2;
-      border-radius: 30px 30px 10px 10px;
-      margin: 20px auto;
-      position: relative;
-      box-shadow: inset 0 -10px 0 rgba(255,255,255,0.3);
+    .active{
+        border-bottom:3px solid white;
+        padding-bottom:5px;
     }
 
-    .nail-icon::before {
-      content: "";
-      position: absolute;
-      bottom: -10px;
-      left: 10px;
-      width: 40px;
-      height: 20px;
-      background: #ffcce6;
-      border-radius: 50%;
+    /* Header */
+    header{
+        text-align:center;
+        padding:50px 20px;
+        background:#ffe4f1;
     }
 
-  </style>
+    header h1{
+        font-size:2.5rem;
+        margin-bottom:15px;
+    }
+
+    header p{
+        font-size:1.1rem;
+        max-width:700px;
+        margin:auto;
+    }
+
+    /* Main Content */
+    .container{
+        width:90%;
+        max-width:1200px;
+        margin:40px auto;
+    }
+
+    .content{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:40px;
+    }
+
+    /* Order Form */
+    .order-form{
+        background:white;
+        padding:25px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .order-form h2{
+        margin-bottom:20px;
+        color:#ff1493;
+    }
+
+    .order-form input,
+    .order-form select,
+    .order-form textarea{
+        width:100%;
+        padding:10px;
+        margin-bottom:15px;
+        border:1px solid #ccc;
+        border-radius:5px;
+    }
+
+    .order-form button{
+        background:#ff1493;
+        color:white;
+        border:none;
+        padding:12px 20px;
+        border-radius:5px;
+        cursor:pointer;
+    }
+
+    /* Gallery */
+    .gallery{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+    }
+
+    .gallery img{
+        width:100%;
+        border-radius:10px;
+    }
+
+    /* Supporting Info */
+    .info{
+        margin-top:50px;
+        background:white;
+        padding:30px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .info h2{
+        color:#ff1493;
+        margin-bottom:15px;
+    }
+
+    .info ul{
+        margin-left:20px;
+        line-height:2;
+    }
+
+    /* CTA */
+    .cta{
+        text-align:center;
+        padding:50px 20px;
+    }
+
+    .cta h2{
+        margin-bottom:15px;
+        color:#ff1493;
+    }
+
+    .cta a{
+        display:inline-block;
+        background:#ff1493;
+        color:white;
+        padding:15px 30px;
+        text-decoration:none;
+        border-radius:5px;
+        font-weight:bold;
+    }
+
+    /* Footer */
+    footer{
+        background:#ff69b4;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:40px;
+    }
+
+    @media(max-width:768px){
+        .content{
+            grid-template-columns:1fr;
+        }
+    }
+</style>
 </head>
 <body>
 
-  <div class="logo-container">
-    <div class="nail-icon"></div>
-    <div class="logo">FlavorTips</div>
-    <div class="tagline">Sweet Shades. Bold Nails.</div>
-  </div>
+<!-- Navbar -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="order.html" class="active">Order Now</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Page Header -->
+<header>
+    <h1>Order Your Favorite Flavored Nail Polish</h1>
+    <p>
+        Browse our delicious-inspired nail polish collection and place your order
+        for unique, long-lasting colors that let your personality shine.
+    </p>
+</header>
+
+<!-- Main Content -->
+<div class="container">
+
+    <div class="content">
+
+        <!-- Order Form -->
+        <div class="order-form">
+            <h2>Place Your Order</h2>
+
+            <form action="thankyou.html">
+
+                <input type="text" placeholder="Full Name" required>
+
+                <input type="email" placeholder="Email Address" required>
+
+                <select required>
+                    <option value="">Choose a Flavor</option>
+                    <option>Strawberry Splash</option>
+                    <option>Cherry Burst</option>
+                    <option>Vanilla Dream</option>
+                    <option>Blueberry Bliss</option>
+                    <option>Watermelon Pop</option>
+                </select>
+
+                <input type="number" placeholder="Quantity" min="1" required>
+
+                <textarea rows="4" placeholder="Special Requests"></textarea>
+
+                <button type="submit">Submit Order</button>
+
+            </form>
+        </div>
+
+        <!-- Gallery -->
+        <div>
+            <h2 style="color:#ff1493; margin-bottom:15px;">Popular Flavors</h2>
+
+            <div class="gallery">
+                <img src="images/strawberry.jpg" alt="Strawberry Nail Polish">
+                <img src="images/cherry.jpg" alt="Cherry Nail Polish">
+                <img src="images/vanilla.jpg" alt="Vanilla Nail Polish">
+                <img src="images/blueberry.jpg" alt="Blueberry Nail Polish">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Supporting Information -->
+    <section class="info">
+        <h2>Customer Information</h2>
+
+        <ul>
+            <li><strong>Business Hours:</strong> Monday – Saturday, 9:00 AM – 7:00 PM</li>
+            <li><strong>Location:</strong> Available Online & Nationwide Shipping</li>
+            <li><strong>Availability:</strong> Limited seasonal flavors released monthly</li>
+            <li><strong>Pricing:</strong> $8.99 per bottle or 3 for $24.99</li>
+            <li><strong>Shipping Policy:</strong> Orders processed within 2–3 business days</li>
+            <li><strong>Return Policy:</strong> Unopened products may be returned within 14 days</li>
+        </ul>
+    </section>
+
+</div>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Ready to Add Flavor to Your Style?</h2>
+    <p style="margin-bottom:20px;">
+        Complete your order today and enjoy our most popular flavored nail polish collection.
+    </p>
+
+    <a href="contact.html">Contact Us Before Ordering</a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 FlavorGlow Nail Polish. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>   
+      
+      
+ 
+  
 
     
   
 
 
-        <!--[if lt IE 7]>
-            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your expernience.</p>
-        <![endif]-->
+
 
         
-        <script src="" async defer></script>
-    </body>
-</html>
