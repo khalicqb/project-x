@@ -8,21 +8,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us</title>
+    <title>About Us | Flavor Nails</title>
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <style>
         .hero {
-            background-color: #f8f9fa;
+            background-color: #ffe4f1;
             padding: 80px 0;
         }
 
         .founder-img {
             width: 100%;
             max-width: 300px;
-            border-radius: 10px;
+            border-radius: 15px;
         }
 
         footer {
@@ -33,172 +33,178 @@
 
         .nav-link.active {
             font-weight: bold;
-            color: #0d6efd !important;
+            color: #ff4fa3 !important;
+        }
+
+        .value-card {
+            transition: transform 0.3s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
         }
     </style>
 </head>
 <body>
 
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <div class="container">
-            <a class="navbar-brand" href="#">Your Business</a>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Flavor Nails</a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Products</a>
+                </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link active" href="about.html">About</a>
-                    </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="about.html">About</a>
+                </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
-                    </li>
-                </ul>
-            </div>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
         </div>
-    </nav>
+    </div>
+</nav>
 
-    <!-- Header -->
-    <header class="hero text-center">
-        <div class="container">
-            <h1 class="display-4">About Us</h1>
-            <p class="lead">
-                We help people find practical solutions that make their everyday lives easier and more successful.
-            </p>
-        </div>
-    </header>
-
-    <!-- Origin Story -->
-    <section class="container py-5">
-        <h2 class="mb-4">Our Story</h2>
-
-        <p>
-            We started this business because we saw how difficult it was for people to find reliable, personalized support when they needed it most.
-            Too many customers were left with confusing options and little guidance.
+<!-- Header -->
+<header class="hero text-center">
+    <div class="container">
+        <h1 class="display-4">About Us</h1>
+        <p class="lead">
+            Bringing color, creativity, and delicious-inspired fun to every manicure.
         </p>
+    </div>
+</header>
 
-        <p>
-            Our goal is to provide straightforward solutions that save time, reduce stress, and help people achieve better results.
-            Whether you're just getting started or looking to grow, we're here to help.
-        </p>
-    </section>
+<!-- Origin Story -->
+<section class="container py-5">
+    <h2 class="mb-4">Our Story</h2>
 
-    <!-- Mission & Values -->
-    <section class="bg-light py-5">
-        <div class="container">
-            <h2 class="text-center mb-5">What We Stand For</h2>
+    <p>
+        We started Flavor Nails because we wanted nail polish to be more exciting than just color alone. Traditional polishes looked great, but they didn't offer the fun, playful experience we imagined.
+    </p>
 
-            <div class="row g-4">
+    <p>
+        Our flavored nail polish is made for beauty lovers who enjoy expressing their personality through unique products. We combine vibrant shades with fun flavor-inspired themes to make every manicure memorable.
+    </p>
+</section>
 
-                <div class="col-md-4">
-                    <div class="card h-100 text-center">
-                        <div class="card-body">
-                            <h3>🤝</h3>
-                            <h5 class="card-title">Personal Support</h5>
-                            <p class="card-text">
-                                We take time to understand each customer's unique needs and goals.
-                            </p>
-                        </div>
+<!-- Mission / Values -->
+<section class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">What We Stand For</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card value-card h-100 text-center shadow-sm">
+                    <div class="card-body">
+                        <h1>🍓</h1>
+                        <h5>Fun Flavors</h5>
+                        <p>
+                            Every product is inspired by sweet and exciting flavors that make nail care more enjoyable.
+                        </p>
                     </div>
                 </div>
-
-                <div class="col-md-4">
-                    <div class="card h-100 text-center">
-                        <div class="card-body">
-                            <h3>💡</h3>
-                            <h5 class="card-title">Practical Solutions</h5>
-                            <p class="card-text">
-                                We focus on solutions that are simple, effective, and easy to implement.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4">
-                    <div class="card h-100 text-center">
-                        <div class="card-body">
-                            <h3>📈</h3>
-                            <h5 class="card-title">Long-Term Growth</h5>
-                            <p class="card-text">
-                                We aim to help our customers build lasting success, not just quick fixes.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Founder Section -->
-    <section class="container py-5">
-        <h2 class="mb-5 text-center">Meet the Founder</h2>
-
-        <div class="row align-items-center">
-
-            <div class="col-md-4 text-center">
-                <img src="images/founder.jpg" alt="Founder Photo" class="founder-img mb-3">
-                <h4>Jane Smith</h4>
-                <p class="text-muted">Founder & Owner</p>
             </div>
 
-            <div class="col-md-8">
-                <p>
-                    Jane founded the business after years of working directly with clients and seeing the challenges they faced.
-                    She wanted to create a company that delivers honest guidance, personalized service, and real results.
-                </p>
+            <div class="col-md-4">
+                <div class="card value-card h-100 text-center shadow-sm">
+                    <div class="card-body">
+                        <h1>🎨</h1>
+                        <h5>Creative Self-Expression</h5>
+                        <p>
+                            We encourage customers to show their personality through colorful and unique nail designs.
+                        </p>
+                    </div>
+                </div>
+            </div>
 
-                <p>
-                    Today, she continues to lead the team with a customer-first mindset and a commitment to helping people succeed.
-                </p>
+            <div class="col-md-4">
+                <div class="card value-card h-100 text-center shadow-sm">
+                    <div class="card-body">
+                        <h1>✨</h1>
+                        <h5>Quality Beauty Products</h5>
+                        <p>
+                            We focus on creating nail polish that is vibrant, long-lasting, and designed to stand out.
+                        </p>
+                    </div>
+                </div>
             </div>
 
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- CTA -->
-    <section class="bg-primary text-white text-center py-5">
-        <div class="container">
-            <h2>Ready to work with us?</h2>
-            <p class="mb-4">
-                Discover how our services can help you reach your goals.
+<!-- Founder Section -->
+<section class="container py-5">
+    <h2 class="text-center mb-5">Meet the Founder</h2>
+
+    <div class="row align-items-center">
+
+        <div class="col-md-4 text-center">
+            <img src="images/founder.jpg" alt="Founder Photo" class="founder-img mb-3">
+
+            <h4>Jessica Sweet</h4>
+            <p class="text-muted">Founder & Owner</p>
+        </div>
+
+        <div class="col-md-8">
+            <p>
+                I created Flavor Nails because I wanted beauty products to feel more playful and creative. Combining my love for colorful nail art and fun flavor-inspired ideas helped me create a brand that makes manicures more exciting.
             </p>
 
-            <a href="services.html" class="btn btn-light btn-lg">
-                See what we offer →
-            </a>
+            <p>
+                My goal is to help customers express themselves through unique products that bring confidence, creativity, and fun to everyday beauty routines.
+            </p>
         </div>
-    </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container text-center">
-            <p class="mb-1">&copy; 2026 Your Business. All Rights Reserved.</p>
+    </div>
+</section>
 
-            <div>
-                <a href="index.html" class="text-white text-decoration-none me-3">Home</a>
-                <a href="services.html" class="text-white text-decoration-none me-3">Services</a>
-                <a href="about.html" class="text-white text-decoration-none fw-bold">About</a>
-                <a href="contact.html" class="text-white text-decoration-none">Contact</a>
-            </div>
+<!-- CTA -->
+<section class="text-center py-5 text-white" style="background-color:#ff4fa3;">
+    <div class="container">
+        <h2>Ready to work with us?</h2>
+        <p class="mb-4">
+            Discover our collection of fun, colorful flavored nail polishes.
+        </p>
+
+        <a href="services.html" class="btn btn-light btn-lg">
+            See what we offer →
+        </a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container text-center">
+        <p class="mb-2">&copy; 2026 Flavor Nails. All Rights Reserved.</p>
+
+        <div>
+            <a href="index.html" class="text-white text-decoration-none me-3">Home</a>
+            <a href="services.html" class="text-white text-decoration-none me-3">Products</a>
+            <a href="about.html" class="text-white text-decoration-none fw-bold me-3">About</a>
+            <a href="contact.html" class="text-white text-decoration-none">Contact</a>
         </div>
-    </footer>
+    </div>
+</footer>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
