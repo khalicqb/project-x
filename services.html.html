@@ -3,88 +3,308 @@
 <!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
 <!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
 <!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
-<html>
-    <head>
-      <meta charset="UTF-8">
-  <title>POOLISHED FLAVOR</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', sans-serif;
-      background: linear-gradient(135deg, #ffe0f0, #fff5cc);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-    }
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Flavor Nails</title>
 
-    .logo-container {
-      text-align: center;
-    }
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    .logo {
-      font-size: 48px;
-      font-weight: bold;
-      color: #d63384;
-      position: relative;
-      display: inline-block;
-    }
+    <style>
+        .hero {
+            background-color: #ffe4f1;
+            padding: 80px 0;
+        }
 
-    .logo::after {
-      content: "🍓🍑🍒";
-      font-size: 24px;
-      position: absolute;
-      right: -80px;
-      top: 5px;
-    }
+        .nav-link.active {
+            color: #ff4fa3 !important;
+            font-weight: bold;
+        }
 
-    .tagline {
-      font-size: 18px;
-      color: #6c757d;
-      margin-top: 10px;
-      letter-spacing: 1px;
-    }
+        .product-card img {
+            height: 250px;
+            object-fit: cover;
+        }
 
-    .nail-icon {
-      width: 60px;
-      height: 120px;
-      background: #ff66b2;
-      border-radius: 30px 30px 10px 10px;
-      margin: 20px auto;
-      position: relative;
-      box-shadow: inset 0 -10px 0 rgba(255,255,255,0.3);
-    }
+        .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #ff4fa3;
+        }
 
-    .nail-icon::before {
-      content: "";
-      position: absolute;
-      bottom: -10px;
-      left: 10px;
-      width: 40px;
-      height: 20px;
-      background: #ffcce6;
-      border-radius: 50%;
-    }
+        .cta-strip {
+            background-color: #ff4fa3;
+            color: white;
+            padding: 60px 0;
+        }
 
-  </style>
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px 0;
+        }
+    </style>
 </head>
 <body>
 
-  <div class="logo-container">
-    <div class="nail-icon"></div>
-    <div class="logo">FlavorTips</div>
-    <div class="tagline">Sweet Shades. Bold Nails.</div>
-  </div>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Flavor Nails</a>
 
-    
-  
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
 
-        <!--[if lt IE 7]>
-            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your expernience.</p>
-        <![endif]-->
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
 
-        
-        <script src="" async defer></script>
-    </body>
+                <li class="nav-item">
+                    <a class="nav-link active" href="services.html">Products</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Header -->
+<header class="hero text-center">
+    <div class="container">
+        <h1 class="display-4">Our Products</h1>
+        <p class="lead">
+            Designed for beauty lovers who want colorful, fun, and flavor-inspired nail polish that stands out.
+        </p>
+    </div>
+</header>
+
+<!-- Product Grid -->
+<section class="container py-5">
+    <h2 class="text-center mb-5">Featured Flavored Nail Polishes</h2>
+
+    <div class="row g-4">
+
+        <!-- Product 1 -->
+        <div class="col-md-4">
+            <div class="card product-card h-100 shadow">
+                <img src="images/strawberry-polish.jpg" class="card-img-top" alt="Strawberry Nail Polish">
+
+                <div class="card-body">
+                    <h5 class="card-title">Strawberry Splash</h5>
+
+                    <p class="card-text">
+                        A vibrant pink polish inspired by sweet strawberries. Perfect for creating playful and eye-catching nail designs.
+                    </p>
+
+                    <p class="price">$8.99</p>
+
+                    <a href="contact.html" class="btn btn-primary">
+                        Order Now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-md-4">
+            <div class="card product-card h-100 shadow">
+                <img src="images/blueberry-polish.jpg" class="card-img-top" alt="Blueberry Nail Polish">
+
+                <div class="card-body">
+                    <h5 class="card-title">Blueberry Burst</h5>
+
+                    <p class="card-text">
+                        A bold blue shade inspired by juicy blueberries. This polish adds a fresh and modern touch to any manicure.
+                    </p>
+
+                    <p class="price">$9.99</p>
+
+                    <a href="contact.html" class="btn btn-primary">
+                        Order Now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-md-4">
+            <div class="card product-card h-100 shadow">
+                <img src="images/watermelon-polish.jpg" class="card-img-top" alt="Watermelon Nail Polish">
+
+                <div class="card-body">
+                    <h5 class="card-title">Watermelon Twist</h5>
+
+                    <p class="card-text">
+                        A bright red polish inspired by summer watermelon flavors. Great for fun seasonal looks and vibrant nail art.
+                    </p>
+
+                    <p class="price">$10.99</p>
+
+                    <a href="contact.html" class="btn btn-primary">
+                        Order Now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Differentiator Section -->
+<section class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Why Choose Flavor Nails?</h2>
+
+        <div class="row text-center">
+
+            <div class="col-md-4">
+                <h1>🍓</h1>
+                <h4>Unique Flavor Themes</h4>
+                <p>
+                    Unlike competitors that focus only on color, our products combine color and flavor-inspired creativity.
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h1>🎨</h1>
+                <h4>Exclusive Designs</h4>
+                <p>
+                    Our nail polish collections are designed around fun fruit themes that help customers express themselves.
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h1>✨</h1>
+                <h4>Long-Lasting Quality</h4>
+                <p>
+                    We provide vibrant colors and durable finishes that keep nails looking great longer.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Accordion -->
+<section class="container py-5">
+    <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+
+    <div class="accordion" id="faqAccordion">
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq1">
+                    Are your nail polishes safe?
+                </button>
+            </h2>
+
+            <div id="faq1" class="accordion-collapse collapse show"
+                data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                    Yes! Our products are made with quality ingredients and are intended for cosmetic use.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq2">
+                    How long does the polish last?
+                </button>
+            </h2>
+
+            <div id="faq2" class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                    Most customers enjoy vibrant color for up to one week with proper application.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq3">
+                    Do you offer gift sets?
+                </button>
+            </h2>
+
+            <div id="faq3" class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                    Yes! We offer seasonal bundles and gift collections throughout the year.
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA Strip -->
+<section class="cta-strip text-center">
+    <div class="container">
+        <h2>Ready to order?</h2>
+        <p class="mb-4">
+            Explore our flavorful collection and find your new favorite shade today.
+        </p>
+
+        <a href="contact.html" class="btn btn-light btn-lg">
+            Contact Us
+        </a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container text-center">
+
+        <p class="mb-2">
+            &copy; 2026 Flavor Nails. All Rights Reserved.
+        </p>
+
+        <div>
+            <a href="index.html" class="text-white text-decoration-none me-3">
+                Home
+            </a>
+
+            <a href="services.html" class="text-white text-decoration-none fw-bold me-3">
+                Products
+            </a>
+
+            <a href="about.html" class="text-white text-decoration-none me-3">
+                About
+            </a>
+
+            <a href="contact.html" class="text-white text-decoration-none">
+                Contact
+            </a>
+        </div>
+
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
 </html>
